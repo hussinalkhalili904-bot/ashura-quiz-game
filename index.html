@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحة البداية</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+ <style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,body{
+
+margin: 0;
+  width:100%;
+  padding: 0;
+  min-height:100%;
+  overflow: hidden;
+}
+.container{
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  background-image: url(images/background.png.jpeg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  box-sizing: border-box;
+  border: 5px solid #c49a2c;
+  border-radius: 28px;
+}
+body{
+  min-height:100dvh;
+  font-family:Arial,sans-serif;
+  overflow:hidden;
+  color:white;
+}
+
+.overlay{
+  width:100%;
+  min-height:100vh;
+  background:rgba(0,0,0,0.45);
+
+  position:relative;
+  padding:clamp(18px,4vw,35px) clamp(15px,6vw,55px);
+}
+
+.top-area{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:clamp(8px,3vw,25px);
+}
+
+.logo-box{
+  width:clamp(80px,20vw,180px);
+  text-align:center;
+}
+
+.logo-box img{
+  width:clamp(60px,13vw,115px);
+  height:clamp(60px,13vw,115px);
+  object-fit:contain;
+  filter:drop-shadow(0 0 10px black);
+}
+
+.logo-text{
+  color:#d4af37;
+  font-size:clamp(11px,2.4vw,20px);
+  font-weight:900;
+  text-shadow:
+    0 0 12px #d4af37,
+    0 0 35px black;
+  margin-top:clamp(5px,1.5vw,10px);
+  line-height:1.4;
+}
+
+.center-title{
+  flex:1;
+  text-align:center;
+  padding-top:clamp(18px,5vw,35px);
+}
+
+.main-title{
+  font-size:clamp(30px,8vw,64px);
+  font-weight:900;
+  color:#d4af37;
+  text-shadow:
+    0 0 12px #d4af37,
+    0 0 35px black;
+}
+
+.fancy-divider{
+  color:#d4af37;
+  font-size:clamp(16px,3.5vw,26px);
+  margin:clamp(5px,1vw,8px) 0;
+  text-shadow:0 0 12px black;
+}
+
+.branch-title{
+  color:#d4af37;
+  font-size:clamp(20px,5vw,34px);
+  font-weight:900;
+  text-shadow:0 0 15px black;
+}
+
+.center-content{
+  position:absolute;
+  top: 90%;
+  left:50%;
+  transform:translate(-50%,-50%);
+}
+
+.start-phrases{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:clamp(8px,3vw,18px);
+  direction:rtl;
+  color:#d6a12b;
+  font-size:clamp(13px,3vw,22px);
+  font-weight:bold;
+  width:max-content;
+  max-width:90vw;
+  margin-top: 30px;
+}
+
+.phrase{
+  display:flex;
+  align-items:center;
+  gap:clamp(4px,1vw,8px);
+  white-space:nowrap;
+}
+
+.icon{
+  font-size:clamp(22px,5vw,34px);
+  color:black;
+}
+
+.divider{
+  width:2px;
+  height:clamp(28px,7vw,45px);
+  background:linear-gradient(to bottom,transparent,#d6a12b,transparent);
+}
+
+.start-btn{
+  position:absolute;
+  margin-bottom: 30px;
+  bottom:clamp(35px,8vh,60px);
+  left:50%;
+  transform:translateX(-50%);
+  text-decoration:none;
+  background:black;
+  color:#8b6f00;
+  padding:clamp(10px,2.5vw,15px) clamp(35px,8vw,55px);
+  border-radius:10px;
+  font-size:clamp(22px,5vw,40px);
+  font-weight:bolder;
+  border:1px solid #d4af37;
+  box-shadow:
+    0 0 0 3px black,
+    0 0 0 7px #d4af37,
+    0 0 20px black;
+  transition:0.3s;
+  white-space:nowrap;
+}
+
+.start-btn:hover{
+  transform:translateX(-50%) scale(1.06);
+}
+
+.container{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+@media (max-width:600px){
+  body{
+    background-position:center;
+  }
+
+  .overlay{
+    padding-top:22px;
+  }
+
+  .center-content{
+    top:76%;
+  }
+
+  .start-btn{
+    bottom:25px;
+  }
+}
+
+@keyframes spin{
+  from{transform:rotate(0deg);}
+  to{transform:rotate(360deg);}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+  <div class="overlay">
+
+    <div class="top-area">
+
+      <div class="logo-box">
+        <img src="./images/Logo Kashaf.png " alt="شعار الكشافة">
+        <div class="logo-text">جمعية كشافة الرسالة الإسلامية</div>
+      </div>
+
+      <div class="center-title">
+        <div class="main-title">عهدٌ_لا_ينكسر</div>
+        <div class="fancy-divider">✦━━━━━━✦</div>
+        <div class="branch-title">شعبة_الخرايب</div>
+      </div>
+
+      <div class="logo-box">
+        <img src="./images/amal.png" alt="حركة أمل">
+        <div class="logo-text">حركة أمل</div>
+      </div>
+
+    </div>
+<div class="center-content">
+    <a href="loading.html" class="start-btn">ابدأ اللعبة
+
+    </a>
+
+
+  <div class="start-phrases">
+  <div class="phrase">
+    <span class="icon">🏮</span>
+    <span>قيمنا تهدينا</span>
+  </div>
+  <div class="divider"></div>
+  <div class="phrase">
+    <span class="icon">👏</span>
+    <span>عهدنا باقي</span>
+  </div>
+  <div class="divider"></div>
+  <div class="phrase">
+    <span class="icon"></span>
+    <span>على درب الحسين🚩</span>
+  </div>
+</div>
+
+    
+
+  
+</div>
+
+</body>
+</html>
